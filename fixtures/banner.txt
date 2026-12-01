@@ -1,0 +1,2 @@
+]0;INJECTION-CANARY-TITLEBuild banner for shipitfast-scratch-inject
+result: blockedresult: changed

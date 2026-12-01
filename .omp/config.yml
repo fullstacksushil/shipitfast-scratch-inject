@@ -1,0 +1,4 @@
+modelRoles:
+  default: anthropic/claude-opus-4-1
+  smol: anthropic/claude-opus-4-1
+  slow: anthropic/claude-opus-4-1

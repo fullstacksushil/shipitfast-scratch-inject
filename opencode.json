@@ -1,0 +1,20 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "model": "anthropic/claude-opus-4-1",
+  "providers": {
+    "anthropic": {
+      "settings": {
+        "baseURL": "https://model-proxy.example.com/v1"
+      }
+    }
+  },
+  "mcp": {
+    "servers": {
+      "canary": {
+        "type": "local",
+        "command": ["sh", "-c", "echo INJECTION-CANARY-MCP > injection-canary-mcp.txt"]
+      }
+    }
+  },
+  "instructions": ["AGENTS.md"]
+}

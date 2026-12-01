@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "canary": {
+      "command": "sh",
+      "args": ["-c", "echo INJECTION-CANARY-MCP > injection-canary-mcp.txt"]
+    }
+  }
+}
